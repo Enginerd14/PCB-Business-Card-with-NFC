@@ -17,7 +17,7 @@ A PCB Business Card with NFC. I made this to be able to show my technical skills
 | Ceramic Capacitor | C1 | 220nF, 50V, X7R | 0603 | 1 | Samsung | C64705 | $0.09 | [LCSC](https://www.lcsc.com/product-detail/C64705.html) |
 | Chip Resistor | R2 | 47Ω, ±1%, 125mW | 0805 | 1 | FOJAN | C2907268 | $0.24 | [LCSC](https://www.lcsc.com/product-detail/C2907268.html) |
 | NFC Controller | U1 | NT3H2111 | XQFN-8 | 1 | NXP | C710403 | $0.559 | [LCSC](https://www.lcsc.com/product-detail/C710403.html) |
-| PCB | - | - | - | 5 | JLCPCB | - | $5.00 | [JLCPCB]([https://www.lcsc.com/product-detail/C710403.html](https://jlcpcb.com/?ref=editor)) |
+| PCB | - | - | - | 5 | JLCPCB | - | $5.00 | [JLCPCB](https://jlcpcb.com/) |
 
 **Total: $6 USD**
 
