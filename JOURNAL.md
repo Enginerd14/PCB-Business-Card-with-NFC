@@ -51,4 +51,4 @@ Finished designing the back to complete entire PCB
 
 https://lapse.hackclub.com/timelapse/nGN-uOQTD8cA
 
-Time spent: 02:00
+Time spent: 01:13
